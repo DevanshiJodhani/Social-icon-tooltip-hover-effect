@@ -1,0 +1,83 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+    background: linear-gradient(135deg, #eef2f7, #dfe7f3);
+}
+
+.social-bar{
+    display: flex;
+    gap: 18px;
+    padding: 12px 24px;
+    background-color: #fff;
+    border-radius: 40px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.0.8);
+}
+
+.icon{
+    position: relative;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: #444;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: 0.35s;
+}
+
+.icon:hover{
+    color: #fff;
+    transform: translateY(-4px) scale(1.1);
+}
+
+.tooltip{
+    position: absolute;
+    top: -38px;
+    padding: 5px 12px;
+    white-space: nowrap;
+    background-color: #111;
+    color: #fff;
+    font-size: 11px;
+    border-radius: 14px;
+    transform: translateY(8px);
+    opacity: 0;
+    transition: 0.25s;
+}
+
+.tooltip::after{
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -15px;
+    border-style: solid;
+    border-color: #111 transparent transparent transparent;
+    border-width: 8px;
+}
+
+.icon:hover .tooltip{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.instagram:hover{
+    background-color: #e1306c;
+}
+.facebook:hover{
+    background-color: #1877f2;
+}
+.youtube:hover{
+    background-color: #ff0000;
+}
+.linkedin:hover{
+    background-color: #0077b5;
+}
+.discord:hover{
+    background-color: #5865f2;
+}
